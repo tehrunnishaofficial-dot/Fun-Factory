@@ -107,7 +107,7 @@ export function SettingsSheet({
                   App <span className="hub-gradient-text">Settings</span>
                 </h3>
                 <p className="text-[11.5px] text-[#CEB8EF]">
-                  NEXA ARCADE · GameHub Preferences
+                  Fun Factory · Preferences
                 </p>
               </div>
               <button

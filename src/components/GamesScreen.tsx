@@ -168,7 +168,7 @@ export function GamesScreen({
               arcadeAudio.playTap();
               onOpenRewards();
             }}
-            aria-label="GameHub logo"
+            aria-label="Fun Factory logo"
             className="anim-logo-float relative w-[74px] h-[64px] -ml-1 shrink-0 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F000FF] rounded-2xl"
           >
             <img

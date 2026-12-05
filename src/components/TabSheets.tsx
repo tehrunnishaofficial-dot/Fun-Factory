@@ -323,7 +323,7 @@ export function ProfileActionSheet({
       subtitle: 'Sample in-app balance · No real-money value',
     },
     support: { title: 'Help &', accent: 'Support', subtitle: 'Quick answers & tips' },
-    about: { title: 'About', accent: 'App', subtitle: 'NEXA ARCADE — GameHub' },
+    about: { title: 'About', accent: 'App', subtitle: 'Fun Factory' },
     logout: { title: 'Log', accent: 'Out', subtitle: 'Reset current guest session' },
     pro: {
       title: 'Upgrade to',
@@ -722,15 +722,15 @@ export function ProfileActionSheet({
         <div className="flex flex-col items-center text-center gap-2.5">
           <img
             src="/assets/gamehub/logo_controller.png"
-            alt="NEXA ARCADE logo"
+            alt="Fun Factory logo"
             referrerPolicy="no-referrer"
             className="w-20 h-16 object-contain drop-shadow-[0_0_16px_rgba(215,0,255,0.65)]"
           />
           <div>
             <div className="font-display text-[18px] font-extrabold text-white">
-              NEXA <span className="hub-gradient-text">ARCADE</span>
+              Fun <span className="hub-gradient-text">Factory</span>
             </div>
-            <div className="text-[11px] text-[#D8C5F4]">GameHub · Version 1.0.0</div>
+            <div className="text-[11px] text-[#D8C5F4]">Version 1.0.0</div>
           </div>
           <div className="w-full rounded-[14px] bg-[#120324] border border-[#9E2BFF]/35 p-3 text-[11px] text-[#E0CFF8] leading-relaxed flex items-start gap-2 text-left">
             <Info className="w-4 h-4 text-[#E66BFF] shrink-0 mt-0.5" />
@@ -787,7 +787,7 @@ export function ProfileActionSheet({
           />
           <div>
             <div className="font-display text-[18px] font-extrabold text-white">
-              NEXA <span className="text-[#FFD84D]">Pro VIP</span>
+              Fun Factory <span className="text-[#FFD84D]">Pro VIP</span>
             </div>
             <div className="text-[11px] text-[#E0CFF8] mt-0.5">
               Coming Soon — In-app billing is not connected yet.

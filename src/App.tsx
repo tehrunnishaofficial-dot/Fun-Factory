@@ -44,7 +44,7 @@ import { ChessGame } from './components/games/ChessGame';
 export default function App() {
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
   const [progress, setProgress] = useState<PlayerProgress>(() => loadProgress());
-  const [activeTab, setActiveTab] = useState<NavTab>('rewards');
+  const [activeTab, setActiveTab] = useState<NavTab>('home');
   const [activeGame, setActiveGame] = useState<GameId | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [rewardsOpen, setRewardsOpen] = useState(false);
@@ -192,10 +192,10 @@ export default function App() {
         return;
       }
       if (taskId === 'share_app') {
-        const shareText = `Join me on NEXA ARCADE (GameHub)! Player ID: ${progress.profile.playerId}`;
+        const shareText = `Join me on Fun Factory! Player ID: ${progress.profile.playerId}`;
         if (typeof navigator !== 'undefined' && navigator.share) {
           navigator
-            .share({ title: 'NEXA ARCADE', text: shareText })
+            .share({ title: 'Fun Factory', text: shareText })
             .then(() => completeDailyTask('share_app', 'Shared! +200 Sample Coins earned'))
             .catch(() => {
               // User cancelled native share sheet; do not show an error
@@ -335,8 +335,8 @@ export default function App() {
                         arcadeAudio.playTap();
                         setRewardsOpen(true);
                       }}
-                      aria-label="GameHub logo"
-                      className="anim-logo-float relative w-[74px] h-[66px] -ml-1 shrink-0 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F000FF] rounded-2xl"
+                      aria-label="Fun Factory logo"
+                      className="anim-logo-float relative w-[70px] h-[62px] -ml-1 shrink-0 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F000FF] rounded-2xl"
                     >
                       <img
                         src="/assets/gamehub/logo_controller.png"
@@ -347,13 +347,13 @@ export default function App() {
                       />
                     </motion.button>
 
-                    {/* App Title "GameHub" & Subtitle "• Play • Enjoy • Win" */}
+                    {/* App Title "Fun Factory" & Subtitle "• Play • Enjoy • Win" */}
                     <div className="flex flex-col justify-center min-w-0 -mt-0.5">
-                      <h1 className="font-display text-[32px] sm:text-[33.5px] font-extrabold leading-[1.02] tracking-[-0.025em] whitespace-nowrap select-none">
+                      <h1 className="font-display text-[25px] min-[375px]:text-[28px] sm:text-[30px] font-extrabold leading-[1.04] tracking-[-0.025em] whitespace-nowrap select-none">
                         <span className="text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]">
-                          Game
+                          Fun{' '}
                         </span>
-                        <span className="hub-gradient-text">Hub</span>
+                        <span className="hub-gradient-text">Factory</span>
                       </h1>
                       <p className="mt-0.5 flex items-center gap-1.5 text-[12.5px] font-medium tracking-[0.01em] text-[#EFE6FF] whitespace-nowrap select-none">
                         <span className="text-[#C837FF] text-[10px]" aria-hidden="true">•</span>
