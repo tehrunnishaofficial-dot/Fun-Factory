@@ -339,7 +339,7 @@ export default function App() {
                       className="anim-logo-float relative w-[70px] h-[62px] -ml-1 shrink-0 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F000FF] rounded-2xl"
                     >
                       <img
-                        src="/assets/gamehub/logo_controller.png"
+                        src="./assets/gamehub/logo_controller.png"
                         alt="Glowing purple gaming controller logo with gold crown"
                         draggable={false}
                         referrerPolicy="no-referrer"
@@ -592,7 +592,7 @@ export default function App() {
                     {/* Bouncing 3D Gift Box */}
                     <div className="anim-gift-bounce relative z-10 w-[56px] h-[56px] shrink-0 flex items-center justify-center">
                       <img
-                        src="/assets/gamehub/daily_gift.png"
+                        src="./assets/gamehub/daily_gift.png"
                         alt="3D golden gift box with purple ribbon"
                         draggable={false}
                         referrerPolicy="no-referrer"

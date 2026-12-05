@@ -98,7 +98,7 @@ export function HeroShowcase({ onHeroTap }: HeroShowcaseProps) {
       >
         <div className="anim-hero-float absolute -right-[2px] -top-[4px] w-[88.5%] h-[234px] flex items-center justify-end">
           <img
-            src="/assets/gamehub/hero_collage.png"
+            src="./assets/gamehub/hero_collage.png"
             alt="3D neon gaming controller surrounded by Ludo dice, pawn, golden trophy, Ace of Spades card, Carrom board, 8 Ball Pool ball, candy, sliced watermelon, and Tic Tac Toe board"
             draggable={false}
             referrerPolicy="no-referrer"

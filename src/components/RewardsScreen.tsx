@@ -108,7 +108,7 @@ export function RewardsScreen({
             className="anim-logo-float relative w-[70px] h-[60px] -ml-1 shrink-0 flex items-center justify-center"
           >
             <img
-              src="/assets/gamehub/logo_controller.png"
+              src="./assets/gamehub/logo_controller.png"
               alt="Glowing purple gaming controller logo with gold crown"
               draggable={false}
               referrerPolicy="no-referrer"
@@ -202,7 +202,7 @@ export function RewardsScreen({
             {/* Floating 3D Treasure Chest + Coins + Purple Gift Box */}
             <div className="anim-hero-float pointer-events-none absolute -left-[2px] -top-[10px] bottom-[1px] w-[58%] z-10 flex items-center">
               <img
-                src="/assets/gamehub/reward_hero_chest.png"
+                src="./assets/gamehub/reward_hero_chest.png"
                 alt="3D golden treasure chest filled with glowing coins and purple gift box"
                 draggable={false}
                 referrerPolicy="no-referrer"
@@ -408,7 +408,7 @@ export function RewardsScreen({
                   {/* Coin stack + reward amount */}
                   <div className="flex items-center gap-1 shrink-0 mr-1">
                     <img
-                      src="/assets/gamehub/rw_coins_small.png"
+                      src="./assets/gamehub/rw_coins_small.png"
                       alt="Coins"
                       draggable={false}
                       referrerPolicy="no-referrer"
@@ -534,7 +534,7 @@ export function RewardsScreen({
             {/* Floating golden trophy with laurels */}
             <div className="anim-hero-float pointer-events-none absolute left-[4px] -top-[6px] w-[82px] h-[60px] z-20 flex items-center justify-center">
               <img
-                src="/assets/gamehub/reward_trophy_laurel.png"
+                src="./assets/gamehub/reward_trophy_laurel.png"
                 alt="Golden star trophy with laurel wreaths"
                 draggable={false}
                 referrerPolicy="no-referrer"

@@ -325,7 +325,7 @@ export function DailyRewardsSheet({
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-center gap-3">
                 <img
-                  src="/assets/gamehub/daily_gift.png"
+                  src="./assets/gamehub/daily_gift.png"
                   alt="Daily reward gift box"
                   referrerPolicy="no-referrer"
                   className="anim-gift-bounce w-12 h-12 object-contain drop-shadow-[0_0_12px_rgba(255,190,40,0.45)]"

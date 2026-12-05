@@ -172,7 +172,7 @@ export function GamesScreen({
             className="anim-logo-float relative w-[74px] h-[64px] -ml-1 shrink-0 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F000FF] rounded-2xl"
           >
             <img
-              src="/assets/gamehub/logo_controller.png"
+              src="./assets/gamehub/logo_controller.png"
               alt="Glowing purple gaming controller logo with gold crown"
               draggable={false}
               referrerPolicy="no-referrer"
@@ -462,7 +462,7 @@ export function GamesScreen({
             {/* Bouncing 3D Golden Treasure Chest overflowing with purple gems */}
             <div className="anim-gift-bounce pointer-events-none absolute left-[4px] -top-[10px] z-20 w-[86px] h-[64px] flex items-center justify-center">
               <img
-                src="/assets/gamehub/games_tab_chest.png"
+                src="./assets/gamehub/games_tab_chest.png"
                 alt="Golden treasure chest filled with glowing purple gems"
                 draggable={false}
                 referrerPolicy="no-referrer"

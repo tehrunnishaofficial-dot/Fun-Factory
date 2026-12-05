@@ -107,7 +107,7 @@ export function ProfileScreen({
             className="anim-logo-float relative w-[68px] h-[58px] -ml-1 shrink-0 flex items-center justify-center"
           >
             <img
-              src="/assets/gamehub/logo_controller.png"
+              src="./assets/gamehub/logo_controller.png"
               alt="Glowing purple gaming controller logo with gold crown"
               draggable={false}
               referrerPolicy="no-referrer"
@@ -285,7 +285,7 @@ export function ProfileScreen({
               className="flex items-center justify-center gap-2 px-1 active:scale-95 transition-transform"
             >
               <img
-                src="/assets/gamehub/rw_store_coins.png"
+                src="./assets/gamehub/rw_store_coins.png"
                 alt="Coins"
                 draggable={false}
                 referrerPolicy="no-referrer"
@@ -308,7 +308,7 @@ export function ProfileScreen({
               className="flex items-center justify-center gap-2 px-1 active:scale-95 transition-transform"
             >
               <img
-                src="/assets/gamehub/rw_store_diamond.png"
+                src="./assets/gamehub/rw_store_diamond.png"
                 alt="Diamonds"
                 draggable={false}
                 referrerPolicy="no-referrer"
@@ -331,7 +331,7 @@ export function ProfileScreen({
               className="flex items-center justify-center gap-1.5 px-1 active:scale-95 transition-transform"
             >
               <img
-                src="/assets/gamehub/profile_trophy.png"
+                src="./assets/gamehub/profile_trophy.png"
                 alt="Total Wins"
                 draggable={false}
                 referrerPolicy="no-referrer"
@@ -433,7 +433,7 @@ export function ProfileScreen({
             className="profile-menu-row h-[46px] px-3 rounded-[14px] flex items-center justify-between gap-2.5 text-left"
           >
             <img
-              src="/assets/gamehub/daily_gift.png"
+              src="./assets/gamehub/daily_gift.png"
               alt=""
               referrerPolicy="no-referrer"
               className="anim-card-float w-[31px] h-[31px] object-contain shrink-0"
@@ -447,7 +447,7 @@ export function ProfileScreen({
               </div>
             </div>
             <img
-              src="/assets/gamehub/profile_medal.png"
+              src="./assets/gamehub/profile_medal.png"
               alt=""
               referrerPolicy="no-referrer"
               className="w-[30px] h-[30px] object-contain shrink-0"
@@ -466,7 +466,7 @@ export function ProfileScreen({
             className="profile-menu-row h-[46px] px-3 rounded-[14px] flex items-center justify-between gap-2.5 text-left"
           >
             <img
-              src="/assets/gamehub/profile_trophy.png"
+              src="./assets/gamehub/profile_trophy.png"
               alt=""
               referrerPolicy="no-referrer"
               className="anim-card-float w-[30px] h-[30px] object-contain shrink-0"
@@ -479,7 +479,7 @@ export function ProfileScreen({
               <div className="text-[9.2px] text-[#D8C5F4] truncate">See top players</div>
             </div>
             <img
-              src="/assets/gamehub/rw_store_crown.png"
+              src="./assets/gamehub/rw_store_crown.png"
               alt=""
               referrerPolicy="no-referrer"
               className="w-[30px] h-[25px] object-contain shrink-0"
@@ -498,7 +498,7 @@ export function ProfileScreen({
             className="profile-menu-row h-[46px] px-3 rounded-[14px] flex items-center justify-between gap-2.5 text-left"
           >
             <img
-              src="/assets/gamehub/profile_wallet.png"
+              src="./assets/gamehub/profile_wallet.png"
               alt=""
               referrerPolicy="no-referrer"
               className="anim-card-float w-[29px] h-[29px] object-contain shrink-0"
@@ -513,7 +513,7 @@ export function ProfileScreen({
               </div>
             </div>
             <img
-              src="/assets/gamehub/profile_wallet.png"
+              src="./assets/gamehub/profile_wallet.png"
               alt=""
               referrerPolicy="no-referrer"
               className="w-[27px] h-[27px] object-contain shrink-0 opacity-95"
@@ -628,7 +628,7 @@ export function ProfileScreen({
             {/* Floating golden crown illustration */}
             <div className="anim-crown-float pointer-events-none absolute left-[24px] top-1/2 -translate-y-1/2 w-[56px] h-[44px] z-10 flex items-center justify-center">
               <img
-                src="/assets/gamehub/profile_vip_crown.png"
+                src="./assets/gamehub/profile_vip_crown.png"
                 alt="Golden VIP Pro crown"
                 draggable={false}
                 referrerPolicy="no-referrer"

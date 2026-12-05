@@ -639,7 +639,7 @@ export function ProfileActionSheet({
           <div className="grid grid-cols-2 gap-2.5">
             <div className="rounded-[16px] bg-gradient-to-b from-[#330A5E] to-[#17032E] border border-[#D45CFF]/55 p-3 flex items-center gap-2.5">
               <img
-                src="/assets/gamehub/rw_store_coins.png"
+                src="./assets/gamehub/rw_store_coins.png"
                 alt="Coins"
                 referrerPolicy="no-referrer"
                 className="w-9 h-9 object-contain shrink-0"
@@ -653,7 +653,7 @@ export function ProfileActionSheet({
             </div>
             <div className="rounded-[16px] bg-gradient-to-b from-[#2B0A5A] to-[#14032C] border border-[#8B5CFF]/55 p-3 flex items-center gap-2.5">
               <img
-                src="/assets/gamehub/rw_store_diamond.png"
+                src="./assets/gamehub/rw_store_diamond.png"
                 alt="Diamonds"
                 referrerPolicy="no-referrer"
                 className="w-9 h-9 object-contain shrink-0"
@@ -721,7 +721,7 @@ export function ProfileActionSheet({
       {action === 'about' && (
         <div className="flex flex-col items-center text-center gap-2.5">
           <img
-            src="/assets/gamehub/logo_controller.png"
+            src="./assets/gamehub/logo_controller.png"
             alt="Fun Factory logo"
             referrerPolicy="no-referrer"
             className="w-20 h-16 object-contain drop-shadow-[0_0_16px_rgba(215,0,255,0.65)]"
@@ -780,7 +780,7 @@ export function ProfileActionSheet({
       {action === 'pro' && (
         <div className="flex flex-col items-center text-center gap-3">
           <img
-            src="/assets/gamehub/profile_vip_crown.png"
+            src="./assets/gamehub/profile_vip_crown.png"
             alt="VIP Crown"
             referrerPolicy="no-referrer"
             className="w-20 h-16 object-contain drop-shadow-[0_0_16px_rgba(255,210,50,0.6)]"
