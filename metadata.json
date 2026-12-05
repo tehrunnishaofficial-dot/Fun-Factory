@@ -1,0 +1,6 @@
+{
+  "name": "NEXA ARCADE",
+  "description": "GameHub — All games in one app. Play Ludo, Carrom, 8 Ball Pool, Fruit Cutting, Candy Crush, Tic Tac Toe, Bubble Shooter, and Chess with daily rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
